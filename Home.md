@@ -1,1 +1,1 @@
-Welcome to the uuri wiki!
+WIKI? What for?
